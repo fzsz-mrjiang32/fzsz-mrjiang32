@@ -1,19 +1,9 @@
-## Andrew M. Pines
- - A student who loves **software** and (a little) hardware
- - A Genshin Impact player (Lv. **59** now)
- - A Critical AI/Agent user (Issue me when you **have tokens**)
- - adenosine monophosphate
-<!--
-**fzsz-mrjiang32/fzsz-mrjiang32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Andrew M. Pines
+#### A student who loves **software** and (a little) hardware
+#### A Genshin Impact player (Lv. **59** now)
+#### A Critical AI/Agent user (Issue me when you **have tokens**)
+#### adenosine monophosphate
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current works
+[!fzsz-mrjiang32/RouterPlus]
+[!fzsz-mrjiang32/DurtyFrag-NDL-W00]
