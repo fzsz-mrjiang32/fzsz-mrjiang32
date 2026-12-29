@@ -5,8 +5,13 @@
  - *adenosine monophosphate*
 
 ### Current works
- - [!fzsz-mrjiang32/RouterPlus](https://github.com/fzsz-mrjiang32/RouterPlus)
- - [!fzsz-mrjiang32/DurtyFrag-NDL-W00](https://github.com/fzsz-mrjiang32/DurtyFrag-NDL-W00)
+ - [fzsz-mrjiang32/RouterPlus](https://github.com/fzsz-mrjiang32/RouterPlus)
+ - [fzsz-mrjiang32/DurtyFrag-NDL-W00](https://github.com/fzsz-mrjiang32/DurtyFrag-NDL-W00)
+ Pull Requests are welcomed!
+
+### Quick Links
+|[Cloudflare](https://dash.cloudflare.com)|[Workbuddy](https://workbuddy.ai/app)|
+|[QwenWork](https://qwenwork.ai/app)|[X](https://x.com/mrjiang32)|
 
 ---
 ```
