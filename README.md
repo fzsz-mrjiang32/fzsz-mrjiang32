@@ -1,5 +1,8 @@
-## Hi there 👋
-
+## Andrew M. Pines
+ - A student who loves **software** and (a little) hardware
+ - A Genshin Impact player (Lv. **59** now)
+ - A Critical AI/Agent user (Issue me when you **have tokens**)
+ - adenosine monophosphate
 <!--
 **fzsz-mrjiang32/fzsz-mrjiang32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
