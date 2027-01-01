@@ -6,7 +6,7 @@
 
 ### Current works
  - [fzsz-mrjiang32/RouterPlus](https://github.com/fzsz-mrjiang32/RouterPlus)  
- - [fzsz-mrjiang32/DurtyFrag-NDL-W00](https://github.com/fzsz-mrjiang32/DurtyFrag-NDL-W00)  
+ - [fzsz-mrjiang32/FZSZ-root](https://github.com/fzsz-mrjiang32/FZSZ-root)  
  Pull Requests are welcomed!
 
 ### Quick Links
